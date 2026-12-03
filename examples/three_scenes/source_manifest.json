@@ -1,0 +1,18 @@
+{
+  "selection": "First frame of each of the first three distinct scenes in timestamp order",
+  "full_indices": [
+    0,
+    39,
+    80
+  ],
+  "scene_tokens": [
+    "bdf1829f1610cfb39bb103c95b882172",
+    "dba743c2264f664d64f3e188969b750e",
+    "5fdb783b378e91d268d662ad029917b9"
+  ],
+  "sample_tokens": [
+    "21a89471a04cca95d5cc1f162a799bb4",
+    "59cbd2a908c1e9f095bfdc0941c38438",
+    "ef2b04047e52248893a26ad039f2d0ae"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "standalone_inference_passed": true,
+  "cases": [
+    {
+      "case": 1,
+      "max_abs_difference": {
+        "/0/pts_bbox/boxes_3d/tensor": 1.9073486328125e-05,
+        "/0/pts_bbox/scores_3d": 7.152557373046875e-07,
+        "/0/pts_bbox/labels_3d": 0.0
+      }
+    },
+    {
+      "case": 2,
+      "max_abs_difference": {
+        "/0/pts_bbox/boxes_3d/tensor": 2.47955322265625e-05,
+        "/0/pts_bbox/scores_3d": 3.948807716369629e-07,
+        "/0/pts_bbox/labels_3d": 0.0
+      }
+    },
+    {
+      "case": 3,
+      "max_abs_difference": {
+        "/0/pts_bbox/boxes_3d/tensor": 2.5987625122070312e-05,
+        "/0/pts_bbox/scores_3d": 4.76837158203125e-07,
+        "/0/pts_bbox/labels_3d": 0.0
+      }
+    }
+  ],
+  "scope": "Standalone copied model versus final JTorch case outputs; existing tested WSL2 runtime; fresh environment installation not rerun."
+}

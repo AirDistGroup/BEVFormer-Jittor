@@ -1,0 +1,697 @@
+{
+  "expected_samples": 1200,
+  "tolerance_absolute_map_nds": 0.005,
+  "checks": {
+    "full_sample_count": true,
+    "same_evaluator": true,
+    "same_annotation": true,
+    "same_metric_keys": true,
+    "headline_keys_present": true,
+    "headline_tolerance": true,
+    "no_nonfinite_mismatch": true
+  },
+  "metrics": {
+    "pts_bbox_NuScenes/NDS": {
+      "reference": 0.06429380626884951,
+      "candidate": 0.06429327596891425,
+      "absolute_difference": 5.302999352557736e-07,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_attr_err": {
+      "reference": null,
+      "candidate": null,
+      "absolute_difference": null,
+      "available": false,
+      "both_undefined": true
+    },
+    "pts_bbox_NuScenes/barrier_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/barrier_vel_err": {
+      "reference": null,
+      "candidate": null,
+      "absolute_difference": null,
+      "available": false,
+      "both_undefined": true
+    },
+    "pts_bbox_NuScenes/bicycle_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bicycle_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/bus_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_AP_dist_0.5": {
+      "reference": 0.3851,
+      "candidate": 0.3851,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_AP_dist_1.0": {
+      "reference": 0.782,
+      "candidate": 0.782,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_AP_dist_2.0": {
+      "reference": 0.9173,
+      "candidate": 0.9173,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_AP_dist_4.0": {
+      "reference": 0.9507,
+      "candidate": 0.9507,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_orient_err": {
+      "reference": 0.0455,
+      "candidate": 0.0454,
+      "absolute_difference": 9.999999999999593e-05,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_scale_err": {
+      "reference": 0.1495,
+      "candidate": 0.1495,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_trans_err": {
+      "reference": 0.4068,
+      "candidate": 0.4068,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/car_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/construction_vehicle_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mAAE": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mAOE": {
+      "reference": 0.9377,
+      "candidate": 0.9377,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mAP": {
+      "reference": 0.07587648615930703,
+      "candidate": 0.07587579675401193,
+      "absolute_difference": 6.894052951011975e-07,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mASE": {
+      "reference": 0.8272,
+      "candidate": 0.8272,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mATE": {
+      "reference": 0.9716,
+      "candidate": 0.9716,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/mAVE": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/motorcycle_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_orient_err": {
+      "reference": 1.394,
+      "candidate": 1.394,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_scale_err": {
+      "reference": 0.122,
+      "candidate": 0.122,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_trans_err": {
+      "reference": 1.3089,
+      "candidate": 1.3089,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/pedestrian_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_attr_err": {
+      "reference": null,
+      "candidate": null,
+      "absolute_difference": null,
+      "available": false,
+      "both_undefined": true
+    },
+    "pts_bbox_NuScenes/traffic_cone_orient_err": {
+      "reference": null,
+      "candidate": null,
+      "absolute_difference": null,
+      "available": false,
+      "both_undefined": true
+    },
+    "pts_bbox_NuScenes/traffic_cone_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/traffic_cone_vel_err": {
+      "reference": null,
+      "candidate": null,
+      "absolute_difference": null,
+      "available": false,
+      "both_undefined": true
+    },
+    "pts_bbox_NuScenes/trailer_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/trailer_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_AP_dist_0.5": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_AP_dist_1.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_AP_dist_2.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_AP_dist_4.0": {
+      "reference": 0.0,
+      "candidate": 0.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_attr_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_orient_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_scale_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_trans_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    },
+    "pts_bbox_NuScenes/truck_vel_err": {
+      "reference": 1.0,
+      "candidate": 1.0,
+      "absolute_difference": 0.0,
+      "available": true,
+      "both_undefined": false
+    }
+  },
+  "per_class_differences_over_0_005": [],
+  "passed": true,
+  "scope": "Task metrics only; input identity, raw heads, detection correspondence and performance require their separate reports"
+}

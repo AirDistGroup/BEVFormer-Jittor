@@ -1,0 +1,13 @@
+.venv/
+.jittor-cache/
+__pycache__/
+*.pyc
+*.so
+*.pth
+*.pt
+checkpoints/*.npz
+outputs/
+results/
+data/
+.DS_Store
+Thumbs.db

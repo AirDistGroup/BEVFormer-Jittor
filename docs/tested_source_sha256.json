@@ -1,0 +1,15 @@
+{
+  "infer.py": "0274d6aa00e1ae745e481b16acb6b2b5e3bca492622b1d3b1f3486bfa0d2dd22",
+  "export_weights.py": "aeada8cbbedc25285a374f2f037c9506340af2b7bd642cc96607c329d22a0e74",
+  "requirements.txt": "cb3be4de24c4385b15ecbde8e8b858ba57bd2d6169406e041a6b2811c4c63ee1",
+  "run.sh": "6bec04bfeac9a5129124f88417155e64fe86625cc4e1cd747d1c272038a1f3e0",
+  "bevformer_jtorch/attention_layers.py": "ce9ac53d658938071c8ea790fb6504783c72cf638efcf9c156352b7bfcdce2a1",
+  "bevformer_jtorch/data.py": "d2e45d04de52781da2df5d8de51ff70e463d8aaef623c2348216d86828c8cb28",
+  "bevformer_jtorch/deformable_attention.py": "f5cad87f4441a83e04248869e8d91926e6ee340ddecbb74f2e61931e8d647063",
+  "bevformer_jtorch/geometry.py": "23f656ab2e0893edf64a1a3c1c660e5c2d4fbc181a8af147b639189ac292e875",
+  "bevformer_jtorch/model.py": "7aeceded8530db61e0d253022dd7088287d3627f02ce548ee3a029f80acd0ba0",
+  "bevformer_jtorch/multihead_attention.py": "41162594f388d130dc25cf396580fc05930dd627812a2b7d3708fcd989a9a210",
+  "bevformer_jtorch/vision.py": "762aec02d12c4b2574e23a0639d3cef33b9216f4e79cae788e29f78800c96826",
+  "bevformer_jtorch/weights.py": "316d69bf868830e5c7156e9b2aa3b4a3ca96839bf5a13335c10f4260be833d7e",
+  "bevformer_jtorch/__init__.py": "dca4f24bf5edd348a00130e7141e2c2816ebafbbe989e48dc3ba970d84941746"
+}
