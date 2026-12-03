@@ -119,11 +119,11 @@ The charts follow the five major module outputs. The upper panel compares output
 
 Both implementations were rerun on all **30 scenes and 1,200 frames** using the original evaluator. Input hashes and frame coverage match.
 
-| Metric | PyTorch | JTorch | Absolute difference |
-| --- | ---: | ---: | ---: |
-| mAP | 0.07587649 | 0.07587580 | 6.89e-7 |
-| NDS | 0.06429381 | 0.06429328 | 5.30e-7 |
-| Read-to-output time | 1,038.4 s | 825.7 s | — |
+| Metric | PyTorch | JTorch | Absolute difference | Speedup |
+| --- | ---: | ---: | ---: | ---: |
+| mAP | 0.07587649 | 0.07587580 | 6.89e-7 | — |
+| NDS | 0.06429381 | 0.06429328 | 5.30e-7 | — |
+| Read-to-output time | 1,038.4 s | 825.7 s | — | 1.26× |
 
 Total time includes reading, preprocessing, uploads, input hashing, inference and per-frame output writes; the first three frames also capture module outputs. Model loading, extra warm-up measurements and metric calculation are outside this interval. These totals describe the validation harness, while the table above measures pure forward.
 
